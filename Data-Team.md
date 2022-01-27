@@ -1,0 +1,13 @@
+# Data Team
+Users working on Expedia projects
+
+||
+| ----------- |
+| [casey_expedia](https://www.openstreetmap.org/user/casey_expedia) |
+| [clarissa@expedia](https://www.openstreetmap.org/user/clarissa@expedia) |
+| [expedia_amanda](https://www.openstreetmap.org/user/expedia_amanda) |
+| [Expedia_John](https://www.openstreetmap.org/user/Expedia_John) |
+| [hvollstedt](https://www.openstreetmap.org/user/hvollstedt) |
+| [jessie_expedia](https://www.openstreetmap.org/user/jessie_expedia) |
+| [PCarew_EG](https://www.openstreetmap.org/user/PCarew_EG) |
+| [tyler_expedia](https://www.openstreetmap.org/user/tyler_expedia) |
