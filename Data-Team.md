@@ -10,4 +10,5 @@ Users working on Expedia projects
 | [hvollstedt](https://www.openstreetmap.org/user/hvollstedt) |
 | [jessie_expedia](https://www.openstreetmap.org/user/jessie_expedia) |
 | [PCarew_EG](https://www.openstreetmap.org/user/PCarew_EG) |
+| [saldana@expedia](https://www.openstreetmap.org/user/saldana@expedia) |
 | [tyler_expedia](https://www.openstreetmap.org/user/tyler_expedia) |
