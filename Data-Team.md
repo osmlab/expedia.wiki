@@ -1,5 +1,5 @@
 # Data Team
-Users working on Expedia projects
+Users working on Expedia Group projects
 
 ||
 | ----------- |
