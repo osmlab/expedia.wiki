@@ -2,6 +2,7 @@
 Users working on Expedia Group projects
 
 ||
+| ----------- |
 | [casey_expedia](https://www.openstreetmap.org/user/casey_expedia) |
 | [clarissa@expedia](https://www.openstreetmap.org/user/clarissa@expedia) |
 | [expedia_amanda](https://www.openstreetmap.org/user/expedia_amanda) |
