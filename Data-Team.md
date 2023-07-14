@@ -14,3 +14,4 @@ Users working on Expedia Group projects
 | [tyler_expedia](https://www.openstreetmap.org/user/tyler_expedia) |
 | [rvoight_EG](https://www.openstreetmap.org/user/rvoight_EG) |
 | [khorlock](https://www.openstreetmap.org/user/khorlock) |
+| [jfletcher_EG](https://www.openstreetmap.org/user/jfletcher_EG) |
