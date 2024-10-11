@@ -12,6 +12,12 @@ Users working on Expedia Group projects
 | [PCarew_EG](https://www.openstreetmap.org/user/PCarew_EG) |
 | [saldana@expedia](https://www.openstreetmap.org/user/saldana@expedia) |
 | [tyler_expedia](https://www.openstreetmap.org/user/tyler_expedia) |
+| [jfletcher_EG](https://www.openstreetmap.org/user/jfletcher_EG) |
+
+
+Former Editors
+
+||
+| ----------- |
 | [rvoight_EG](https://www.openstreetmap.org/user/rvoight_EG) |
 | [khorlock](https://www.openstreetmap.org/user/khorlock) |
-| [jfletcher_EG](https://www.openstreetmap.org/user/jfletcher_EG) |
